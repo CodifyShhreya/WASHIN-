@@ -1,2 +1,2 @@
 # WASHIN-
-Welcome to the EigenLayer AVS Node Performance Tracker! This project is dedicated to tracking and monitoring the performance of EigenLayer operators’ AVS nodes. Our goal is to provide comprehensive insights into node performance metrics, ensuring transparency and reliability for all users.
+The goal is to make LEPTO more than a chatbot: it should act as an intelligent security analyst that evaluates AI-agent activity, identifies suspicious instructions, explains threats, and recommends protective policies.
